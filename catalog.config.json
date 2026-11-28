@@ -1183,6 +1183,34 @@
     },
     {
       "type": "theme",
+      "slug": "varko",
+      "name": "Varko",
+      "source": "private",
+      "icon": "assets/varko.svg",
+      "requires": ">=0.126.0",
+      "paid": {
+        "licenseServer": "https://cleitext.com/api/v1/ext/store/v1",
+        "price": {
+          "amount": 59,
+          "currency": "EUR",
+          "per": "site"
+        },
+        "purchaseUrl": "https://cleitext.com/themes/varko",
+        "updatesMonths": 12
+      },
+      "summary": {
+        "en": "A theme for service catalogs and quote-request portals: white and light grey pages, a deep blue and a warm accent for the buttons, a top bar, dropdown and mega menus, a sticky header with search and a quote button, a band with breadcrumbs, category and service cards, steps, price lists and a service layout with a sticky quote form, all made of ordinary blocks. Paid: €59 a year + VAT; try the demo with Live Preview.",
+        "it": "Un tema per cataloghi di servizi e portali di preventivi: pagine bianche e grigio chiaro, blu profondo e un accento caldo per i pulsanti, barra superiore, menu a tendina e mega menu, intestazione fissa con ricerca e pulsante per il preventivo, fascia con le briciole di pane, schede di categorie e servizi, passaggi, listini e una pagina servizio con il modulo di preventivo sempre a portata, tutto con blocchi normali. A pagamento: 59 € l'anno + IVA; prova la demo con l'Anteprima dal vivo."
+      },
+      "tags": [
+        "business",
+        "services",
+        "catalog",
+        "quotes"
+      ]
+    },
+    {
+      "type": "theme",
       "slug": "zenit",
       "name": "Zenit",
       "summary": {
