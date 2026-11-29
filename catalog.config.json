@@ -57,6 +57,7 @@
         },
         "updatesMonths": 12,
         "purchaseUrl": "https://cleitext.com/plugins/vetta-pro",
+        "purchaseUrls": { "it": "https://cleitext.com/it/plugin/vetta-pro" },
         "licenseServer": "https://cleitext.com/api/v1/ext/store/v1"
       },
       "icon": "assets/vetta-pro.svg"
@@ -85,6 +86,7 @@
         },
         "updatesMonths": 12,
         "purchaseUrl": "https://cleitext.com/plugins/reklaim-pro",
+        "purchaseUrls": { "it": "https://cleitext.com/it/plugin/reklaim-pro" },
         "licenseServer": "https://cleitext.com/api/v1/ext/store/v1"
       },
       "icon": "assets/reklaim-pro.svg"
@@ -114,6 +116,7 @@
         },
         "updatesMonths": 12,
         "purchaseUrl": "https://cleitext.com/plugins/drive",
+        "purchaseUrls": { "it": "https://cleitext.com/it/plugin/drive" },
         "licenseServer": "https://cleitext.com/api/v1/ext/store/v1"
       },
       "icon": "assets/drive.svg"
@@ -143,6 +146,7 @@
         },
         "updatesMonths": 12,
         "purchaseUrl": "https://cleitext.com/plugins/drive",
+        "purchaseUrls": { "it": "https://cleitext.com/it/plugin/drive" },
         "licenseServer": "https://cleitext.com/api/v1/ext/store/v1"
       },
       "icon": "assets/drive-reviews.svg"
@@ -171,6 +175,7 @@
         },
         "updatesMonths": 12,
         "purchaseUrl": "https://cleitext.com/plugins/drive",
+        "purchaseUrls": { "it": "https://cleitext.com/it/plugin/drive" },
         "licenseServer": "https://cleitext.com/api/v1/ext/store/v1"
       },
       "icon": "assets/drive-maps.svg"
@@ -200,6 +205,7 @@
         },
         "updatesMonths": 12,
         "purchaseUrl": "https://cleitext.com/plugins/multilingual-pro",
+        "purchaseUrls": { "it": "https://cleitext.com/it/plugin/multilingual-pro" },
         "licenseServer": "https://cleitext.com/api/v1/ext/store/v1"
       },
       "icon": "assets/multilingual-pro.svg"
@@ -556,6 +562,7 @@
         },
         "updatesMonths": 12,
         "purchaseUrl": "https://cleitext.com/plugins/setax",
+        "purchaseUrls": { "it": "https://cleitext.com/it/plugin/setax" },
         "licenseServer": "https://cleitext.com/api/v1/ext/store/v1"
       },
       "icon": "assets/setax.svg"
@@ -705,6 +712,7 @@
         },
         "updatesMonths": 12,
         "purchaseUrl": "https://cleitext.com/plugins/diorama-pro",
+        "purchaseUrls": { "it": "https://cleitext.com/it/plugin/diorama-pro" },
         "licenseServer": "https://cleitext.com/api/v1/ext/store/v1"
       },
       "icon": "assets/diorama-pro.svg",
@@ -738,6 +746,7 @@
         },
         "updatesMonths": 12,
         "purchaseUrl": "https://cleitext.com/plugins/campus",
+        "purchaseUrls": { "it": "https://cleitext.com/it/plugin/campus" },
         "licenseServer": "https://cleitext.com/api/v1/ext/store/v1"
       },
       "icon": "assets/campus.svg",
@@ -771,6 +780,7 @@
         },
         "updatesMonths": 12,
         "purchaseUrl": "https://cleitext.com/plugins/tell-me-more",
+        "purchaseUrls": { "it": "https://cleitext.com/it/plugin/tell-me-more" },
         "licenseServer": "https://cleitext.com/api/v1/ext/store/v1"
       },
       "icon": "assets/tell-me-more.svg",
@@ -804,6 +814,7 @@
         },
         "updatesMonths": 12,
         "purchaseUrl": "https://cleitext.com/plugins/sigyl",
+        "purchaseUrls": { "it": "https://cleitext.com/it/plugin/sigyl" },
         "licenseServer": "https://cleitext.com/api/v1/ext/store/v1"
       },
       "icon": "assets/sigyl.svg"
@@ -1018,6 +1029,7 @@
         },
         "updatesMonths": 12,
         "purchaseUrl": "https://cleitext.com/plugins/fresco-pro",
+        "purchaseUrls": { "it": "https://cleitext.com/it/plugin/fresco-pro" },
         "licenseServer": "https://cleitext.com/api/v1/ext/store/v1"
       },
       "icon": "assets/fresco-pro.svg",
@@ -1050,6 +1062,7 @@
         },
         "updatesMonths": 12,
         "purchaseUrl": "https://cleitext.com/themes/zenit#pro",
+        "purchaseUrls": { "it": "https://cleitext.com/it/temi/zenit#pro" },
         "licenseServer": "https://cleitext.com/api/v1/ext/store/v1"
       },
       "icon": "assets/zenit-pro.svg",
@@ -1118,6 +1131,7 @@
         },
         "updatesMonths": 12,
         "purchaseUrl": "https://cleitext.com/themes/vitality",
+        "purchaseUrls": { "it": "https://cleitext.com/it/temi/vitality" },
         "licenseServer": "https://cleitext.com/api/v1/ext/store/v1"
       },
       "icon": "assets/vitality.svg",
@@ -1149,6 +1163,7 @@
         },
         "updatesMonths": 12,
         "purchaseUrl": "https://cleitext.com/themes/vetrin",
+        "purchaseUrls": { "it": "https://cleitext.com/it/temi/vetrin" },
         "licenseServer": "https://cleitext.com/api/v1/ext/store/v1"
       },
       "icon": "assets/vetrin.svg"
@@ -1168,6 +1183,7 @@
           "per": "site"
         },
         "purchaseUrl": "https://cleitext.com/themes/vivila",
+        "purchaseUrls": { "it": "https://cleitext.com/it/temi/vivila" },
         "updatesMonths": 12
       },
       "summary": {
@@ -1196,6 +1212,7 @@
           "per": "site"
         },
         "purchaseUrl": "https://cleitext.com/themes/varko",
+        "purchaseUrls": { "it": "https://cleitext.com/it/temi/varko" },
         "updatesMonths": 12
       },
       "summary": {
