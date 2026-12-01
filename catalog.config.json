@@ -569,6 +569,38 @@
     },
     {
       "type": "plugin",
+      "slug": "setax-map",
+      "name": "Setax Map",
+      "summary": {
+        "en": "A clickable map of Italy for the place select of Setax: Italy by regions, a region by provinces, a province by towns, from ISTAT boundaries. Only the areas with results are coloured, and a town goes straight to its page of Setax, with the same addresses and sitemap. Above the list, instead of it, or from a region or province of your own. Add-on of Setax: €29 a year per site + VAT.",
+        "it": "Una cartina cliccabile dell'Italia per la selezione del luogo di Setax: l'Italia per regioni, una regione per province, una provincia per comuni, dai confini ISTAT. Sono colorate solo le zone con risultati e un comune porta subito alla sua pagina di Setax, con gli stessi indirizzi e la stessa sitemap. Sopra l'elenco, al suo posto, o a partire da una regione o provincia. Add-on di Setax: 29 € l'anno per sito + IVA."
+      },
+      "tags": [
+        "maps",
+        "filters",
+        "seo",
+        "places"
+      ],
+      "category": "tools",
+      "source": "private",
+      "requires": ">=0.124.0",
+      "paid": {
+        "price": {
+          "amount": 29,
+          "currency": "EUR",
+          "per": "site"
+        },
+        "updatesMonths": 12,
+        "purchaseUrl": "https://cleitext.com/plugins/setax-map",
+        "purchaseUrls": {
+          "it": "https://cleitext.com/it/plugin/setax-map"
+        },
+        "licenseServer": "https://cleitext.com/api/v1/ext/store/v1"
+      },
+      "icon": "assets/setax-map.svg"
+    },
+    {
+      "type": "plugin",
       "slug": "captcha",
       "name": "Captcha",
       "summary": {
