@@ -588,6 +588,24 @@
     },
     {
       "type": "plugin",
+      "slug": "accesso-dinamico",
+      "name": "Accesso dinamico",
+      "summary": {
+        "en": "The admin's sign-in opens only to those who first visit a secret address of the site: bots that try passwords on /cl-admin are refused before the password is checked. Passkeys and open sessions keep working.",
+        "it": "L'accesso all'amministrazione si apre solo a chi visita prima un indirizzo segreto del sito: i bot che provano le password su /cl-admin vengono respinti prima ancora di controllarle. Passkey e accessi già aperti continuano a funzionare."
+      },
+      "tags": [
+        "security",
+        "login",
+        "admin",
+        "bots"
+      ],
+      "category": "tools",
+      "requires": ">=0.128.0",
+      "icon": "assets/accesso-dinamico.svg"
+    },
+    {
+      "type": "plugin",
       "slug": "social-feed",
       "name": "Social Feed",
       "summary": {
