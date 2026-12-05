@@ -1278,6 +1278,35 @@
     },
     {
       "type": "theme",
+      "slug": "fulcro",
+      "name": "Fulcro",
+      "source": "private",
+      "icon": "assets/fulcro.svg",
+      "requires": ">=0.129.0",
+      "paid": {
+        "licenseServer": "https://cleitext.com/api/v1/ext/store/v1",
+        "price": {
+          "amount": 59,
+          "currency": "EUR",
+          "per": "site"
+        },
+        "purchaseUrl": "https://cleitext.com/themes/fulcro",
+        "purchaseUrls": { "it": "https://cleitext.com/it/temi/fulcro" },
+        "updatesMonths": 12
+      },
+      "summary": {
+        "en": "A multipurpose business theme driven by global options: seven header layouts with a top bar, sticky and transparent headers, a page title bar with breadcrumbs, sidebars, 1–6 footer columns and a copyright bar, a palette of global colors, typography and buttons. Imports the options exported by Avada, so a migrated site keeps its colors, fonts, header and footer. Paid: €59 a year + VAT; try the demo with Live Preview.",
+        "it": "Un tema multiuso per aziende guidato da opzioni globali: sette disposizioni dell'intestazione con barra in alto, intestazione fissa e trasparente, barra del titolo con le briciole di pane, barre laterali, piè di pagina da 1 a 6 colonne e barra del copyright, tavolozza di colori globali, tipografia e pulsanti. Importa le opzioni esportate da Avada, così un sito migrato mantiene colori, caratteri, intestazione e piè di pagina. A pagamento: 59 € l'anno + IVA; prova la demo con l'Anteprima dal vivo."
+      },
+      "tags": [
+        "business",
+        "multipurpose",
+        "header layouts",
+        "avada import"
+      ]
+    },
+    {
+      "type": "theme",
       "slug": "zenit",
       "name": "Zenit",
       "summary": {
