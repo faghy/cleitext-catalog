@@ -279,6 +279,16 @@ function Layout({ head, css, children }: LayoutProps) {
   );
 }
 
+/**
+ * Whether the content has its own h1 (a level 1 heading, an opening of a visual
+ * editor, an h1 in HTML): then the page's title is not a second h1 (1.2.5).
+ */
+export function hasOwnH1(document: unknown): boolean {
+  return /"level":1[,}]|"(?:tag|header_size|html_tag|titleTag|titleTagName)":"h1"|<h1[\s>]/i.test(
+    JSON.stringify(document ?? null),
+  );
+}
+
 function Index(props: TemplateProps) {
   const page = usePage();
   const t = strings(page.locale);
@@ -326,7 +336,11 @@ function Index(props: TemplateProps) {
                     ))}
                   </p>
                 )}
-                <h1>{entry.title}</h1>
+                {hasOwnH1(entry.document) ? (
+                  <p className="cv-title">{entry.title}</p>
+                ) : (
+                  <h1>{entry.title}</h1>
+                )}
                 {isPost && entry.excerpt && <p className="cv-page-lead">{entry.excerpt}</p>}
               </header>
             )}
