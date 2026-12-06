@@ -1278,10 +1278,10 @@
     },
     {
       "type": "theme",
-      "slug": "fulcro",
-      "name": "Fulcro",
+      "slug": "fulkro",
+      "name": "Fulkro",
       "source": "private",
-      "icon": "assets/fulcro.svg",
+      "icon": "assets/fulkro.svg",
       "requires": ">=0.129.0",
       "paid": {
         "licenseServer": "https://cleitext.com/api/v1/ext/store/v1",
@@ -1290,8 +1290,8 @@
           "currency": "EUR",
           "per": "site"
         },
-        "purchaseUrl": "https://cleitext.com/themes/fulcro",
-        "purchaseUrls": { "it": "https://cleitext.com/it/temi/fulcro" },
+        "purchaseUrl": "https://cleitext.com/themes/fulkro",
+        "purchaseUrls": { "it": "https://cleitext.com/it/temi/fulkro" },
         "updatesMonths": 12
       },
       "summary": {
