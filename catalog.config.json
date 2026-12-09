@@ -638,6 +638,24 @@
     },
     {
       "type": "plugin",
+      "slug": "dona",
+      "name": "Dona",
+      "summary": {
+        "en": "A donations box: PayPal with suggested amounts, Liberapay, Stripe, Ko-fi, Buy Me a Coffee, Patreon, GitHub Sponsors, Open Collective and any other link, bank transfer details and the 5×1000 tax code with copy buttons, a Bitcoin address. As a block or under the posts; no payment passes through the site.",
+        "it": "Un box per le donazioni: PayPal con importi suggeriti, Liberapay, Stripe, Ko-fi, Buy Me a Coffee, Patreon, GitHub Sponsors, Open Collective e qualsiasi altro link, i dati del bonifico e il codice fiscale per il 5×1000 con i pulsanti Copia, un indirizzo Bitcoin. Come blocco o sotto gli articoli; nessun pagamento passa dal sito."
+      },
+      "tags": [
+        "donations",
+        "paypal",
+        "liberapay",
+        "fundraising"
+      ],
+      "category": "tools",
+      "requires": ">=0.134.0",
+      "icon": "assets/dona.svg"
+    },
+    {
+      "type": "plugin",
       "slug": "social-feed",
       "name": "Social Feed",
       "summary": {
