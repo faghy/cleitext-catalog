@@ -20,7 +20,7 @@ import { blogColumns, dateBox, firstPostFull, infiniteLoad, isMasonry } from '..
 import { str } from '../core/php.js';
 import { Breadcrumbs, breadcrumbPosition } from './breadcrumbs.js';
 import { ICONS, svg } from './icons.js';
-import { relatedPostsShown } from '../css/lib/footer-global.js';
+import { entryType, relatedPostsShown } from '../css/lib/footer-global.js';
 import { sidebarLayout } from '../css/lib/main.js';
 import { cx, slugId, useR, type R } from './render.js';
 import { Sidebar } from './sidebar.js';
@@ -287,7 +287,10 @@ function TitleParts({ r, entry, banner }: { r: R; entry: PublicEntry; banner?: b
               entry={entry}
               items={metadata}
               separator={separator}
-              prefix={str(o.get(`zn-dynamic-single-${pt}-author-prefix-label`, `${r.t.by} `))}
+              prefix={authorPrefix(
+                r,
+                str(o.get(`zn-dynamic-single-${pt}-author-prefix-label`, '')),
+              )}
             />
           );
         if (name === 'excerpt' && entry.excerpt)
@@ -1094,6 +1097,82 @@ function NoResults({ r }: { r: R }) {
   );
 }
 
+/**
+ * A text option shown on the site: the site's own text, or, while it is
+ * still the theme's English default (or empty), the text in the page's language.
+ */
+function i18nOption(r: R, key: string, english: string, translated: string): string {
+  const v = str(r.o.get(key, ''));
+  return v === '' || v === english ? translated : v;
+}
+
+/**
+ * The text before the author's name: the site's own, or, while it is empty or
+ * still the theme's English «By», «By» in the page's language.
+ */
+function authorPrefix(r: R, label: string): string {
+  return label.trim() === '' || label.trim() === 'By' ? `${r.t.by} ` : label;
+}
+
+/** Paragraphs of a plain text, as WordPress's wpautop makes them. */
+function paragraphs(text: string): ReactNode {
+  return text
+    .split(/\n\s*\n/)
+    .map((p) => p.trim())
+    .filter(Boolean)
+    .map((p, i) => (
+      <p key={i}>
+        {p.split('\n').map((line, j) => (
+          <Fragment key={j}>
+            {j > 0 && <br />}
+            {line}
+          </Fragment>
+        ))}
+      </p>
+    ));
+}
+
+/**
+ * The title area of a list (layout 1): title, description and breadcrumb in
+ * the order of its structure (Blog title area / Search page title → Structure).
+ */
+function TitleArea(props: {
+  r: R;
+  structureKey: string;
+  title: ReactNode;
+  description: string;
+  breadcrumb: boolean;
+}) {
+  const { r } = props;
+  const raw = r.o.get<unknown>(props.structureKey, null);
+  const structure = Array.isArray(raw)
+    ? raw.map((k) => str(k))
+    : [`${props.structureKey}-title`, `${props.structureKey}-description`];
+  if (!structure.length) return null;
+  return (
+    <section className="zn-archive-description">
+      {structure.map((key) => {
+        switch (key.slice(key.lastIndexOf('-') + 1)) {
+          case 'title':
+            return (
+              <h1 key={key} className="page-title zn-archive-title">
+                {props.title}
+              </h1>
+            );
+          case 'description':
+            return props.description ? (
+              <Fragment key={key}>{paragraphs(props.description)}</Fragment>
+            ) : null;
+          case 'breadcrumb':
+            return props.breadcrumb ? <Breadcrumbs key={key} r={r} /> : null;
+          default:
+            return null;
+        }
+      })}
+    </section>
+  );
+}
+
 /** The template of every page (the theme has one: it switches on the kind of page). */
 export function Index(props: TemplateProps) {
   const r = useR();
@@ -1114,10 +1193,14 @@ export function Index(props: TemplateProps) {
             !props.isHome &&
             // The blog title area can be turned off (Blog / Archive → Blog title area).
             r.o.get('zn-archive-post-title', true) !== false && (
-              <section className="zn-archive-description">
-                <h1 className="page-title zn-archive-title">{props.title}</h1>
-                {props.description && <p>{props.description}</p>}
-              </section>
+              <TitleArea
+                r={r}
+                structureKey={`zn-dynamic-archive-${entryType(r.c) || 'post'}-structure`}
+                title={props.title}
+                // A category or tag keeps its description on the term (Zenit 1.3.3).
+                description={props.description || props.term?.description || ''}
+                breadcrumb={!props.author}
+              />
             )
           }
         >
@@ -1125,32 +1208,56 @@ export function Index(props: TemplateProps) {
           <Pages r={r} pagination={props.pagination} />
         </Primary>
       );
-    case 'search':
+    case 'search': {
+      const found = props.entries.length > 0;
       return (
         <Primary
           r={r}
           grid
           location="archive"
           before={
-            <section className="zn-archive-description">
-              <h1 className="page-title zn-archive-title">
-                {props.entries.length ? (
+            <TitleArea
+              r={r}
+              structureKey="section-search-page-title-structure"
+              title={
+                found ? (
                   <>
-                    {r.t.searchResultsFor('')}
+                    {i18nOption(
+                      r,
+                      'section-search-page-title-custom-title',
+                      'Search Results for:',
+                      r.t.searchResultsFor('').trim(),
+                    ) + ' '}
                     <span>{props.query}</span>
                   </>
                 ) : (
                   r.t.nothingFound
-                )}
-              </h1>
-              <Breadcrumbs r={r} />
-            </section>
+                )
+              }
+              description={
+                found
+                  ? i18nOption(
+                      r,
+                      'section-search-page-title-found-custom-description',
+                      'Here are the search results for your search.',
+                      r.t.searchFoundText,
+                    )
+                  : i18nOption(
+                      r,
+                      'section-search-page-title-not-found-custom-description',
+                      'Sorry, but we could not find anything related to your search terms. Please try again.',
+                      r.t.searchNotFoundText,
+                    )
+              }
+              breadcrumb
+            />
           }
         >
-          {props.entries.length ? <PostList r={r} entries={props.entries} /> : <NoResults r={r} />}
+          {found ? <PostList r={r} entries={props.entries} /> : <NoResults r={r} />}
           <Pages r={r} pagination={props.pagination} />
         </Primary>
       );
+    }
     case '404':
       return (
         <Primary r={r} noMain location="hook:zenit_404">

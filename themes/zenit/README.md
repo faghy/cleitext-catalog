@@ -38,6 +38,12 @@ with the title in the page's language while it is the default one. Pages also ge
 styles of the core blocks (columns, separators, buttons, images, quotes, embeds, media & text,
 cover…), so content imported from WordPress keeps its layout.
 
+Since Zenit 1.3.3 the title area of archives and of the search page follows its structure (Blog
+title area / Search page title → Structure): a category or tag shows its description, the search
+page its subheading. The theme's texts are also in Chinese, French, German and Spanish, and its
+English default texts (search heading and subheadings, «By») follow the page's language while the
+site has not changed them.
+
 Lists of posts are numbered page by page (`1 2 … 22 Next →`); how many posts a page shows is the
 site's **Settings → Reading → Posts per page**, and dates follow the site's date format (Settings →
 General, a format of its own such as `F j, Y` since Cleitext 0.82).
