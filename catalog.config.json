@@ -1480,9 +1480,21 @@
       "type": "theme",
       "slug": "taccuino",
       "name": "Taccuino",
+      "source": "private",
+      "paid": {
+        "licenseServer": "https://cleitext.com/api/v1/ext/store/v1",
+        "price": {
+          "amount": 49,
+          "currency": "EUR",
+          "per": "site"
+        },
+        "purchaseUrl": "https://cleitext.com/themes/taccuino",
+        "purchaseUrls": { "it": "https://cleitext.com/it/temi/taccuino" },
+        "updatesMonths": 12
+      },
       "summary": {
-        "en": "A theme for news sites, magazines and blogs: the latest article over its photo, cards of the others, articles with a sidebar and share buttons, a colored band of podcast players, a footer with two menus. Colors, fonts and texts from Customize.",
-        "it": "Un tema per testate online, magazine e blog: l'ultimo articolo sulla sua foto, le card degli altri, articoli con barra laterale e pulsanti di condivisione, una fascia colorata con i player del podcast, un piè di pagina con due menu. Colori, caratteri e testi da Personalizza."
+        "en": "A theme for news sites, magazines and blogs: the latest article over its photo, cards of the others, articles with a sidebar and share buttons, a colored band of podcast players, a footer with two menus. Colors, fonts and texts from Customize. Comes with the Taccuino Blocks plugin. Paid: €49 a year + VAT; try the demo with Live Preview.",
+        "it": "Un tema per testate online, magazine e blog: l'ultimo articolo sulla sua foto, le card degli altri, articoli con barra laterale e pulsanti di condivisione, una fascia colorata con i player del podcast, un piè di pagina con due menu. Colori, caratteri e testi da Personalizza. Con il plugin Taccuino Blocks. A pagamento: 49 € all'anno + IVA; prova la demo con l'Anteprima dal vivo."
       },
       "tags": [
         "news",
