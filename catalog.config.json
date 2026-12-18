@@ -638,6 +638,24 @@
     },
     {
       "type": "plugin",
+      "slug": "userlist",
+      "name": "Userlist",
+      "summary": {
+        "en": "The site's users, chosen by role, as an email draft ready to send (.eml, everyone in Bcc) or a CSV file: to tell everyone the new sign-in address after a move, or any other notice. Only for administrators, every export recorded, nothing leaves the site. Sending from the site too, off until you turn it on.",
+        "it": "Gli utenti del sito, scelti per ruolo, come bozza email pronta da inviare (.eml, tutti in Ccn) o file CSV: per comunicare a tutti il nuovo indirizzo di accesso dopo un trasloco, o qualsiasi altro avviso. Solo per gli amministratori, ogni esportazione registrata, nessun dato esce dal sito. C'è anche l'invio dal sito, spento finché non lo accendi."
+      },
+      "tags": [
+        "users",
+        "email",
+        "export",
+        "csv"
+      ],
+      "category": "tools",
+      "requires": ">=0.138.0",
+      "icon": "assets/userlist.svg"
+    },
+    {
+      "type": "plugin",
       "slug": "dona",
       "name": "Dona",
       "summary": {
