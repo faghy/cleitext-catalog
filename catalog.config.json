@@ -96,8 +96,8 @@
       "slug": "sportel-pro",
       "name": "Sportel Pro",
       "summary": {
-        "en": "More for Sportel: when the site does not say, a button to your contact page or WhatsApp; the status of Cleishop orders (only with number and email); your answers to frequent questions, booking and newsletter pages; every Monday the questions it could not answer, by email; conversations kept 60 days; 150 visitors' questions a day with Chriss base. If the license ends, everything keeps working. Paid: €59 a year for 3 sites + VAT.",
-        "it": "Di più per Sportel: quando il sito non lo dice, un pulsante alla pagina dei contatti o a WhatsApp; lo stato degli ordini Cleishop (solo con numero ed email); le tue risposte alle domande frequenti, le pagine di prenotazione e newsletter; ogni lunedì le domande a cui non ha saputo rispondere, per email; conversazioni conservate 60 giorni; 150 domande dei visitatori al giorno con Chriss base. Se la licenza scade, tutto continua a funzionare. A pagamento: 59 € l'anno per 3 siti + IVA."
+        "en": "More for Sportel: when the site does not say, a button to your contact page or WhatsApp; the status of Cleishop orders (only with number and email); your answers to frequent questions, booking and newsletter pages; every Monday the questions it could not answer, by email; the window's colors; conversations kept 60 days; 150 visitors' questions a day with Chriss base. If the license ends, everything keeps working. Paid: €59 a year for 3 sites + VAT.",
+        "it": "Di più per Sportel: quando il sito non lo dice, un pulsante alla pagina dei contatti o a WhatsApp; lo stato degli ordini Cleishop (solo con numero ed email); le tue risposte alle domande frequenti, le pagine di prenotazione e newsletter; ogni lunedì le domande a cui non ha saputo rispondere, per email; i colori della finestra; conversazioni conservate 60 giorni; 150 domande dei visitatori al giorno con Chriss base. Se la licenza scade, tutto continua a funzionare. A pagamento: 59 € l'anno per 3 siti + IVA."
       },
       "tags": [
         "ai",
@@ -107,7 +107,7 @@
       ],
       "category": "tools",
       "source": "private",
-      "requires": ">=0.140.0",
+      "requires": ">=0.141.0",
       "paid": {
         "price": {
           "amount": 59,
