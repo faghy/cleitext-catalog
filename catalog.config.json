@@ -656,6 +656,24 @@
     },
     {
       "type": "plugin",
+      "slug": "sportel",
+      "name": "Sportel",
+      "summary": {
+        "en": "An AI assistant for your visitors: a chat button that answers only from your own pages, posts and products, with links to them, in the visitor's language. When the site does not say, it does not guess: it tells them to contact you. Says it is an AI, no cookies, conversations kept two days. Works with the free Chriss base or your own AI service.",
+        "it": "Un assistente IA per i tuoi visitatori: un pulsante di chat che risponde solo con le tue pagine, i tuoi articoli e prodotti, con i link, nella lingua del visitatore. Quando il sito non lo dice, non tira a indovinare: invita a contattarvi. Dichiara di essere un'IA, niente cookie, conversazioni conservate due giorni. Funziona con Chriss base gratuito o con un tuo servizio IA."
+      },
+      "tags": [
+        "ai",
+        "chat",
+        "customer service",
+        "assistant"
+      ],
+      "category": "tools",
+      "requires": ">=0.139.0",
+      "icon": "assets/sportel.svg"
+    },
+    {
+      "type": "plugin",
       "slug": "dona",
       "name": "Dona",
       "summary": {
