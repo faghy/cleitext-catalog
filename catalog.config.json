@@ -704,6 +704,24 @@
     },
     {
       "type": "plugin",
+      "slug": "spazho",
+      "name": "Spazho",
+      "summary": {
+        "en": "Your site as a place to explore in 3D: visitors walk through a space (a data center to start with) and its points open your pages, posts and addresses. The same places and links are also on a normal page, so the classic site is always one click away and search engines and screen readers read everything. Light, our own engine, no outside library.",
+        "it": "Il tuo sito come un luogo da esplorare in 3D: i visitatori si muovono in uno spazio (per cominciare un data center) e i suoi punti aprono le tue pagine, i tuoi articoli e i tuoi indirizzi. Gli stessi luoghi e collegamenti sono anche in una pagina normale, quindi il sito classico è sempre a un clic e motori di ricerca e lettori di schermo leggono tutto. Leggero, con un motore nostro, senza librerie esterne."
+      },
+      "tags": [
+        "3d",
+        "virtual tour",
+        "experience",
+        "navigation"
+      ],
+      "category": "tools",
+      "requires": ">=0.142.0",
+      "icon": "assets/spazho.svg"
+    },
+    {
+      "type": "plugin",
       "slug": "dona",
       "name": "Dona",
       "summary": {
