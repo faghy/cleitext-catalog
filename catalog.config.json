@@ -1590,6 +1590,24 @@
       "screenshots": [
         "assets/taccuino.png"
       ]
+    },
+    {
+      "type": "plugin",
+      "slug": "tandem",
+      "name": "Tandem",
+      "summary": {
+        "en": "Your own affiliate program: people who like your site sign up, get their link and earn a commission on the sales, bookings or contacts they bring. Approval by hand or at once, an affiliate area in the account, commissions in percent or fixed with a refund window, payouts by hand with CSV export. Links tracked only with consent. Free: unlimited affiliates, one source (Cleishop, Agenda, Store or Forms).",
+        "it": "Il tuo programma di affiliazione: chi apprezza il tuo sito si iscrive, riceve il suo link e guadagna una commissione sulle vendite, prenotazioni o contatti che porta. Approvazione a mano o immediata, un'area affiliato nell'account, commissioni in percentuale o fisse con un periodo per i rimborsi, pagamenti a mano con esportazione CSV. Link tracciati solo con il consenso. Gratis: affiliati illimitati, una fonte (Cleishop, Agenda, Store o Moduli)."
+      },
+      "tags": [
+        "affiliates",
+        "referrals",
+        "commissions",
+        "marketing"
+      ],
+      "category": "shop",
+      "requires": ">=0.90.0",
+      "icon": "assets/tandem.svg"
     }
   ]
 }
