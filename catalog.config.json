@@ -1608,6 +1608,24 @@
       "category": "shop",
       "requires": ">=0.90.0",
       "icon": "assets/tandem.svg"
+    },
+    {
+      "type": "plugin",
+      "slug": "darcalend",
+      "name": "DarCalend",
+      "summary": {
+        "en": "An events calendar, free: events with their dates (one day or more, with times or all day), venues with the map and organizers with their contacts. A calendar-style date on each event and in the lists, the details at the top of the event's page with “Add to calendar”, upcoming or past events in date order and a month calendar, as blocks and Fresco elements. Search engines get each event's date and place. An alternative to The Events Calendar: events imported from WordPress keep their dates, venue and organizer.",
+        "it": "Un calendario degli eventi, gratuito: eventi con le loro date (uno o più giorni, con orario o per tutto il giorno), luoghi con la mappa e organizzatori con i contatti. La data in stile calendario su ogni evento e negli elenchi, i dettagli in cima alla pagina dell'evento con «Aggiungi al calendario», i prossimi eventi o quelli passati in ordine di data e un calendario del mese, come blocchi ed elementi di Fresco. I motori di ricerca ricevono data e luogo di ogni evento. Un'alternativa a The Events Calendar: gli eventi importati da WordPress mantengono date, luogo e organizzatore."
+      },
+      "tags": [
+        "events",
+        "calendar",
+        "venues",
+        "organizers"
+      ],
+      "category": "tools",
+      "requires": ">=0.147.0",
+      "icon": "assets/darcalend.svg"
     }
   ]
 }
