@@ -1626,6 +1626,38 @@
       "category": "tools",
       "requires": ">=0.147.0",
       "icon": "assets/darcalend.svg"
+    },
+    {
+      "type": "plugin",
+      "slug": "spazho-pro",
+      "name": "Spazho Pro",
+      "summary": {
+        "en": "More for Spazho: two more environments (a shop and a hotel), the floor plan to move around the place, your brand's colours, «Add to cart» and «Book» buttons on the points (Cleishop, Agenda) and the visitors' paths, counted without cookies. Paid: €59 a year for 3 sites + VAT.",
+        "it": "Di più per Spazho: due ambienti in più (un negozio e un albergo), la pianta per muoversi nel luogo, i colori del tuo marchio, i pulsanti «Aggiungi al carrello» e «Prenota» sui punti (Cleishop, Agenda) e i percorsi dei visitatori, contati senza cookie. A pagamento: 59 € l'anno per 3 siti + IVA."
+      },
+      "tags": [
+        "3d",
+        "virtual tour",
+        "shop",
+        "booking"
+      ],
+      "category": "tools",
+      "source": "private",
+      "requires": ">=0.147.2",
+      "paid": {
+        "price": {
+          "amount": 59,
+          "currency": "EUR",
+          "per": "site"
+        },
+        "updatesMonths": 12,
+        "purchaseUrl": "https://cleitext.com/plugins/spazho-pro",
+        "purchaseUrls": {
+          "it": "https://cleitext.com/it/plugin/spazho-pro"
+        },
+        "licenseServer": "https://cleitext.com/api/v1/ext/store/v1"
+      },
+      "icon": "assets/spazho-pro.svg"
     }
   ]
 }
