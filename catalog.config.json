@@ -973,6 +973,38 @@
     },
     {
       "type": "plugin",
+      "slug": "gift-cards",
+      "name": "Gift cards",
+      "summary": {
+        "en": "Gift cards for Cleishop, spent like money: fixed or free amounts with the recipient, a personal message and a sending day, an unguessable code emailed only once the order is paid. The balance goes down over several orders and the rest is kept; a gift card is a way to pay, not a discount, so the order's VAT does not change, and an order covered in full needs no gateway. Cancelled or refunded orders give the credit back. List, balances, movements, manual cards, blocks, expiry and CSV export in the admin. Cards already sold stay spendable if the licence ends. Paid: €49 a year for 1 site, €99 a year for up to 10 sites.",
+        "it": "Buoni regalo a scalare per Cleishop: importi fissi o liberi con destinatario, messaggio personale e giorno di invio, un codice non indovinabile mandato via email solo a ordine pagato. Il saldo scende ordine dopo ordine e il resto si conserva; il buono è un mezzo di pagamento, non uno sconto, quindi l'IVA dell'ordine non cambia, e un ordine coperto per intero non passa dal gateway. Ordini annullati o rimborsati riaccreditano il buono. Elenco, saldi, movimenti, buoni creati a mano, blocco, scadenza ed export CSV nell'amministrazione. I buoni già venduti restano spendibili anche se la licenza scade. A pagamento: 49 € l'anno per 1 sito, 99 € l'anno fino a 10 siti."
+      },
+      "tags": [
+        "gift cards",
+        "vouchers",
+        "shop",
+        "payments"
+      ],
+      "category": "shop",
+      "source": "private",
+      "requires": ">=0.150.0",
+      "paid": {
+        "price": {
+          "amount": 49,
+          "currency": "EUR",
+          "per": "site"
+        },
+        "updatesMonths": 12,
+        "purchaseUrl": "https://cleitext.com/plugins/gift-cards",
+        "purchaseUrls": {
+          "it": "https://cleitext.com/it/plugin/gift-cards"
+        },
+        "licenseServer": "https://cleitext.com/api/v1/ext/store/v1"
+      },
+      "icon": "assets/gift-cards.svg"
+    },
+    {
+      "type": "plugin",
       "slug": "antispam",
       "name": "Antispam",
       "summary": {
