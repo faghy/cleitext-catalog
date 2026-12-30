@@ -126,8 +126,8 @@
       "slug": "drive",
       "name": "Drive",
       "summary": {
-        "en": "A guide to a territory for local and tourist portals: places with their venues, attractions and active deals, \"where to eat in…\" and \"nearby\" lists, a facts box on every venue (address, hours, services, links), structured data (Restaurant, Hotel, Museum…) and an optional nightly sync of the venues from any JSON or CSV source. Drive suite: €69 a year per site + VAT, with Drive Reviews and Drive Maps.",
-        "it": "Una guida del territorio per portali locali e turistici: luoghi con i loro locali, attrazioni e convenzioni attive, elenchi «dove mangiare a…» e «nei dintorni», un box dei dati su ogni locale (indirizzo, orari, servizi, link), dati strutturati (Restaurant, Hotel, Museum…) e una sincronizzazione notturna facoltativa dei locali da qualsiasi fonte JSON o CSV. Suite Drive: 69 € l'anno per sito + IVA, con Drive Recensioni e Drive Mappe."
+        "en": "A guide to a territory for local and tourist portals: places with their venues, attractions and active deals, \"where to eat in…\" and \"nearby\" lists, a facts box on every venue (address, hours, services, links), structured data (Restaurant, Hotel, Museum…) and an optional nightly sync of the venues from any JSON or CSV source. Drive suite: €69 a year per site + VAT, with Drive Reviews, Drive Maps and Drive Contributions.",
+        "it": "Una guida del territorio per portali locali e turistici: luoghi con i loro locali, attrazioni e convenzioni attive, elenchi «dove mangiare a…» e «nei dintorni», un box dei dati su ogni locale (indirizzo, orari, servizi, link), dati strutturati (Restaurant, Hotel, Museum…) e una sincronizzazione notturna facoltativa dei locali da qualsiasi fonte JSON o CSV. Suite Drive: 69 € l'anno per sito + IVA, con Drive Recensioni, Drive Mappe e Drive Contributi."
       },
       "tags": [
         "directory",
@@ -209,6 +209,36 @@
         "licenseServer": "https://cleitext.com/api/v1/ext/store/v1"
       },
       "icon": "assets/drive-maps.svg"
+    },
+    {
+      "type": "plugin",
+      "slug": "drive-contributions",
+      "name": "Drive Contributions",
+      "summary": {
+        "en": "Readers' contributions to a Drive guide: an «Add information» button on places, venues and attractions, a form with the place filled in and up to 5 photos stripped of GPS and camera data and kept private, a review queue for the editors with internal notes, an email for each one, spam checks without third-party captchas and the email erased after the review. Nothing is published by itself. Drive suite: €69 a year per site + VAT, one licence with Drive, Drive Reviews and Drive Maps.",
+        "it": "I contributi dei lettori per una guida Drive: un pulsante «Aggiungi informazioni» su luoghi, locali e attrazioni, un modulo con il luogo già scelto e fino a 5 foto ripulite da GPS e dati della fotocamera e tenute private, una coda di revisione per la redazione con note interne, un'email per ogni contributo, controlli antispam senza captcha di terzi e l'email cancellata dopo la revisione. Niente viene pubblicato da solo. Suite Drive: 69 € l'anno per sito + IVA, una licenza con Drive, Drive Recensioni e Drive Mappe."
+      },
+      "tags": [
+        "contributions",
+        "user content",
+        "directory",
+        "tourism"
+      ],
+      "category": "tools",
+      "source": "private",
+      "requires": ">=0.124.0",
+      "paid": {
+        "price": {
+          "amount": 69,
+          "currency": "EUR",
+          "per": "site"
+        },
+        "updatesMonths": 12,
+        "purchaseUrl": "https://cleitext.com/plugins/drive",
+        "purchaseUrls": { "it": "https://cleitext.com/it/plugin/drive" },
+        "licenseServer": "https://cleitext.com/api/v1/ext/store/v1"
+      },
+      "icon": "assets/drive-contributions.svg"
     },
     {
       "type": "plugin",
